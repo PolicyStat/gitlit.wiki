@@ -12,11 +12,13 @@ This feature is necessary for any of the other features to work properly, since 
 
 ## Commit a new revision provided a new document
 ### Description
-
+A user should be able to submit a new version of the document (with changes made as they desire) as a commit, and Psychic-Octo-Robot will convert that into the appropriate commit changes in Git.
 ### Risks
-
+Having this work when branching off a section could be interesting, as it would require that certain sections be the only things that are changed. Though this should be handled neatly once the organization of the repo directory is decided.
+**Risk Level:** Medium (Should be straightforward how to do it, but possible that there are issues that come up later)
 ### Priority
-
+2
+This feature is a linchpin feature, without this, the system doesn't really matter.
 
 ## Commit a new revision provided a changed subsection?
 ### Description
