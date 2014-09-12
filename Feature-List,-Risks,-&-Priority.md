@@ -5,7 +5,7 @@ Users should be able to create a Git repository with Psychic-Octo-Robot by givin
 ### Risks
 This could run into issues with private repos, as users may have too many repos to have one document per repo, especially if they are going to be made private.
 
-Risk Level: Medium (Large problem, not likely to happen as we are going to address it beforehand)
+**Risk Level:** Medium (Large problem, not likely to happen as we are going to address it beforehand)
 ### Priority
 1
 This feature is necessary for any of the other features to work properly, since we need to set up the repo in such a way that all the other operations will be supported.
