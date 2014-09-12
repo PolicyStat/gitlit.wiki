@@ -24,7 +24,7 @@ This feature is a linchpin feature, without this, the system doesn't really matt
 
 ## Commit a new revision provided a changed subsection?
 ### Description
-
+This may be automatically done in the previous feature, more requirements gathering needs to be done before we can state more about this feature.
 ### Risks
 
 ### Priority
@@ -32,11 +32,13 @@ This feature is a linchpin feature, without this, the system doesn't really matt
 
 ## View differences between revisions of a document
 ### Description
-
+Users should see a well-defined and obvious diff between the old revision and the new revision, ideally rendering the HTML in a manner that lets them see the webpage before and after the change.
 ### Risks
-
+There could be some difficulty with _how_ we note the changes, as color changes could be unnoticeable depending on what the CSS of the page is meant to be.
 ### Priority
+3
 
+If users can't see the differences between revisions of the document, then the tool doesn't really help with managing documents like Git very well, in fact, it might even be worse.
 
 ## Accept/Reject capability for merge conflicts
 ### Description
