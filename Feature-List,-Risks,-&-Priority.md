@@ -11,13 +11,49 @@ Risk Level: Medium (Large problem, not likely to happen as we are going to addre
 This feature is necessary for any of the other features to work properly, since we need to set up the repo in such a way that all the other operations will be supported.
 
 ## Commit a new revision provided a new document
+### Description
+
+### Risks
+
+### Priority
+
 
 ## Commit a new revision provided a changed subsection?
+### Description
+
+### Risks
+
+### Priority
+
 
 ## View differences between revisions of a document
+### Description
+
+### Risks
+
+### Priority
+
 
 ## Accept/Reject capability for merge conflicts
+### Description
+
+### Risks
+
+### Priority
+
 
 ## Line-by-line Pull Requests
+### Description
+
+### Risks
+
+### Priority
+
 
 ## Commit new revisions of a document to a branch
+### Description
+
+### Risks
+
+### Priority
+
