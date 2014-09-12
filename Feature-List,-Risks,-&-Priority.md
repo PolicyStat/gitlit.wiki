@@ -42,19 +42,23 @@ If users can't see the differences between revisions of the document, then the t
 
 ## Accept/Reject capability for merge conflicts
 ### Description
-
+Users should be able to view any conflicts that come up in an attempted merge, select which version they would like to be used, and then approve the merge, all via a web-based UI.
 ### Risks
-
+Even current merge conflict tools are confusing, so there could be some difficulty in making the UI in such a way that is clear to all users and yet still has the power that is needed to solve merge conflicts.
 ### Priority
+6
 
+This feature matters, but users could always just prevent merge conflicts from ever happening by checking things beforehand.
 
 ## Line-by-line Pull Requests
 ### Description
-
+Users should be able to send requests to other contributors of a repository to review and approve their changes made to a document. Reviewers should be able to view the changes, approve, deny, and comment on changes that are in that diff.
 ### Risks
-
+Finding a solid way to turn a GitHub pull request into a form that is easily view-able via Psychic-Octo-Robot's diff viewer could be an interesting challenge. That being said, there are plenty of options, so not much risk overall.
 ### Priority
+5
 
+Pull requests and reviews are critical to any form of document creation, whether they are source code files or something else. This makes this feature critical right behind basic functionality.
 
 ## Commit new revisions of a document to a branch
 ### Description
