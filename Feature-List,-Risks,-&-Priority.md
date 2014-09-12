@@ -8,6 +8,7 @@ This could run into issues with private repos, as users may have too many repos 
 **Risk Level:** Medium (Large problem, not likely to happen as we are going to address it beforehand)
 ### Priority
 1
+
 This feature is necessary for any of the other features to work properly, since we need to set up the repo in such a way that all the other operations will be supported.
 
 ## Commit a new revision provided a new document
@@ -18,6 +19,7 @@ Having this work when branching off a section could be interesting, as it would 
 **Risk Level:** Medium (Should be straightforward how to do it, but possible that there are issues that come up later)
 ### Priority
 2
+
 This feature is a linchpin feature, without this, the system doesn't really matter.
 
 ## Commit a new revision provided a changed subsection?
