@@ -62,8 +62,10 @@ Pull requests and reviews are critical to any form of document creation, whether
 
 ## Commit new revisions of a document to a branch
 ### Description
-
+A major function of Git is the ability to branch off of a repo and make changes that don't block the pipeline for other people. As such, we want to allow users to branch off of individual sections, as well as the document as a whole, and then allow them to make changes to make individual little changes to these branches.
 ### Risks
-
+Deciding what the right action regarding editing sections that are in a branch or not in a branch is a bit complex, so there is some risk that whatever choice we make might not be intuitive to a large number of people that we don't have access to when user-testing.
 ### Priority
+4
 
+Branching is super critical to git and Psychic-Octo-Robot; we have to have it right after basic committing and repository setup.
