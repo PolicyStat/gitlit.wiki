@@ -79,3 +79,64 @@ On organization:
 
 Next meeting:
 * present feature list with priority and risk assessments
+
+# Client Meeting Tuesday, Sept. 9, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Wes
+Agenda:
+•	Tools investigation
+o	What did we find
+o	What are we planning on using
+o	WHY do we plan on using that?
+•	Timeline
+o	Look at timeline, check for reasonable-ness
+o	Edit as necessary
+o	Add anything that’s missing
+•	Open Questions & Discussion
+•	Next Steps
+o	System Design & Architecture
+o	Setting up Dev tools
+•	Outstanding issues/concerns/comments
+
+On Tools:
+* js-git runs on top of node.js
+* Can js-git run on a browser? - High priority
+* Documentation generators - sphinx (recommended), jsdoc
+
+On Timeline:
+* Prioritization is most important part
+* Acceptance testing at the end of every sprint
+
+On Open Questions:
+* Don't think too much on usage
+* Use cases - "is this html? if not throw warning, else ignore"
+* Create cases where the repository becomes corrupted, and handled cleanly
+
+* Touch html nodes, translate into html
+* Things that aren't renderable (json, xml) - put it in html, let user look at it through browser
+* set a flag in the repository: "File_format = html"
+* git log command isn't as important to implement
+
+* How to deal with remotes through interface: 
+  - Ability to set repository as public/private
+  - Remotes are out of our scope with documents
+* Include repository "fixtures" in test data for reliable tests. 
+  - Git repository within our git repository
+  - Test data that creates a temporary repository
+* Repository of documents (if possible)
+  - low priority
+  - Future-proof: Make document indexable to other documents
+* How users interact: simplest UI possible
+* Use Cases:
+  - Full replacement - "Here's the new thing, figure out what I did"
+  - Version branches
+* Branches that are only based on a subsection - "cool idea"
+
+  Design Related:
+* Style-based diffing - very difficult
+* Side-by-side diff, not inline.
+* Limit the list of attributes that you care about changing.
+* Decide what html elements on which attributes we care about
+* Outsource rendering to the browser
+
+Next Steps:
+* Set up the environment
