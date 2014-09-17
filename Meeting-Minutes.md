@@ -83,27 +83,30 @@ Next meeting:
 # Client Meeting Tuesday, Sept. 9, 2014, 1:30pm
 ### Present: Sydney, Devon, Ian, John, Wes
 Agenda:
-•	Tools investigation
-o	What did we find
-o	What are we planning on using
-o	WHY do we plan on using that?
-•	Timeline
-o	Look at timeline, check for reasonable-ness
-o	Edit as necessary
-o	Add anything that’s missing
-•	Open Questions & Discussion
-•	Next Steps
-o	System Design & Architecture
-o	Setting up Dev tools
-•	Outstanding issues/concerns/comments
+*	Tools investigation
+**	What did we find
+**	What are we planning on using
+**	WHY do we plan on using that?
+*	Timeline
+**	Look at timeline, check for reasonable-ness
+**	Edit as necessary
+**	Add anything that’s missing
+*	Open Questions & Discussion
+*	Next Steps
+**	System Design & Architecture
+**	Setting up Dev tools
+*	Outstanding issues/concerns/comments
 
 On Tools:
 * js-git runs on top of node.js
 * Can js-git run on a browser? - High priority
+** Update: js-git can run on a browser, might need to investigate what this means & how we want it to interact with Server-side code.
 * Documentation generators - sphinx (recommended), jsdoc
+** Update: Sphinx works with Javascript, just takes a bit more configuration
 
 On Timeline:
 * Prioritization is most important part
+** Wes: Looks good, dates may be wrong, but priority seems right
 * Acceptance testing at the end of every sprint
 
 On Open Questions:
