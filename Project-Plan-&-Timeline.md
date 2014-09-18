@@ -1,7 +1,14 @@
 Here be the Project Plan and a timeline of goals for the project to be completed.
 
+# Sprint 0: 9/18/14 - 9/22/14
+* Create CLI which prints out library versions 
+    * Support a -v command that prints out the version of js-git and exits, along with a unit test on this
+    * Support a status command that prints whether or not a git repository exists in your current working directory, along with at least one unit test on this
+* Migrate the information from the wiki (the Problem Statement and proposed feature list are particularly valuable) to Sphinx (or whatever documentation tool you decide on) so that it can be committed to source control. 
+* Create README.md with info on how to set up development environment for new contributors
+
 # Sprint 1: 9/22/14-9/29/14
-* Beginning UI mockups for refinement
+* Beginning Committing UI for refinement
 * Repository initialization/creation given a document
 * Groundwork for Command-line level tool
 
