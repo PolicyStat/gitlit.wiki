@@ -143,3 +143,13 @@ On Open Questions:
 
 Next Steps:
 * Set up the environment
+
+# Project Manager Meeting Friday, Sept. 19, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+
+### Notes taken:
+
+
+
+Next meeting:
+* Show work completed this sprint
