@@ -149,6 +149,9 @@ Next Steps:
 
 ### Notes taken:
 
+* Project goals
+    * The project has changed a bit from being in-depth git tool for developers and HTML editing, and more like git for-dummies.
+
 * Discussed architecture and how we see the application working
     * Came up with an interaction diagram that shows the end-to-end interaction of all the pieces of the system
 
@@ -156,8 +159,11 @@ Next Steps:
     * This will likely be important, as users will need to guarantee that only valid users edit the documents
     * Even if we leave that as something for others to implement as part of their organization, we should do a proof-of-concept
 
+* Sections
+    * If we're abandoning Section-based branches and such, then do we need a file system to handle these?
 
-
+* Data flow
+    * How does Wes envision the data flow?
 
 Next meeting:
 * Show work completed this sprint
