@@ -149,6 +149,14 @@ Next Steps:
 
 ### Notes taken:
 
+* Discussed architecture and how we see the application working
+    * Came up with an interaction diagram that shows the end-to-end interaction of all the pieces of the system
+
+* Authentication
+    * This will likely be important, as users will need to guarantee that only valid users edit the documents
+    * Even if we leave that as something for others to implement as part of their organization, we should do a proof-of-concept
+
+
 
 
 Next meeting:
