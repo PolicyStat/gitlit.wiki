@@ -167,3 +167,35 @@ Next Steps:
 
 Next meeting:
 * Show work completed this sprint
+
+# Client Meeting Tuesday, Sept. 23, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Wes
+Agenda:
+* Library options
+  * Discuss what we found about js-git and why it may not work in more detail if desired
+  * Options if js-git won’t work for us
+  * Risks & Challenges for options moving forward
+* Data flow diagrams
+  * Look at them together 
+  * Build consensus on what the right flow of data should be
+  * Evaluate whether js-git will serve the functions we need for the data flows
+* Current status
+  * Where we are
+  * Outlook for this sprint and next
+* Questions/Comments/Concerns
+
+Notes:
+* Best possible route: Work with js-git. If we run into something js-git doesn't support, shell out to git.
+* If we hit a roadblock with the web client, proceed on the CLI, and make http calls and shell out.
+* Ignore remotes, push, fetch.
+* "Pull request" should actually be a merge request.
+
+Data Storage:
+* Every node can have a child (<span>)
+  - Every node is a folder.
+* Ordering of files: Name-based or data-based
+* .txt files for the context, folders for everything else, json for metadata.
+
+Timeline:
+* example command line functions: PSO commit, PSO add
+* Google "Node.js command line application"
