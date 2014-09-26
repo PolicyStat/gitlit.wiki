@@ -199,3 +199,13 @@ Data Storage:
 Timeline:
 * example command line functions: PSO commit, PSO add
 * Google "Node.js command line application"
+
+
+# Project Manager Meeting Friday, Sept. 19, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+
+### Notes taken:
+
+
+Next meeting:
+* 
