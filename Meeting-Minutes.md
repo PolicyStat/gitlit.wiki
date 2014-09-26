@@ -219,8 +219,11 @@ Timeline:
         * CLI: Looks good, keep working on it
     * John
         * CLI: Where is it? Showed Sriram what he had
+        * Git Metadata: No real progress yet.
     * Sydney
         * Docker: Done, but needs to be iterated upon, also use branches in the future
+
+* Talked about the file structure decision
 
 Next meeting:
 * 
