@@ -205,7 +205,22 @@ Timeline:
 ### Present: Sydney, Devon, Ian, John, Sriram
 
 ### Notes taken:
+* Reviewed data flows 
 
+** Add to upcoming sprint to update problem statement and other wiki pages to reflect lack of remotes **
+** Perhaps make another page of out-of-scope features that used to be a thing **
+
+* Reviewed meeting with Wes and what we discussed, specifically the js-git discussion
+
+* Reviewed individual responsibilities for this sprint and our progress
+    * Ian
+        * UI Mock-up: Decent first go, do iterate on it, maybe some sort of wireframe, or paper copy, then get everyone else to comment on it on GitHub.
+    * Devon
+        * CLI: Looks good, keep working on it
+    * John
+        * CLI: Where is it? Showed Sriram what he had
+    * Sydney
+        * Docker: Done, but needs to be iterated upon, also use branches in the future
 
 Next meeting:
 * 
