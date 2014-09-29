@@ -21,8 +21,13 @@ Here be the Project Plan and a timeline of goals for the project to be completed
 
 # Sprint 2: 9/26/14-10/3/14
 * Further UI mockups
+    * Repository Initialization UI
+    * Look at CSS frameworks and things to make UI look decent
 * Start on repository initialization
+    * Given an HTML document, parse it into a directory that will be tracked by js-git
 * Finalize repository structure & metadata tracking
+    * Metadata file structure
+    * ID-generation method
 
 # Sprint 3: 10/3/14-10/10/14
 * Begin rough UI integration with calls that already exist
