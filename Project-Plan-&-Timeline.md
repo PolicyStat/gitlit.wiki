@@ -1,11 +1,8 @@
 Here be the Project Plan and a timeline of goals for the project to be completed.
 
 # Mini-Sprint 0: 9/18/14 - 9/22/14
-* Create CLI which prints out library versions 
-    * Support a -v command that prints out the version of js-git and exits, along with a unit test on this
-    * Support a status command that prints whether or not a git repository exists in your current working directory, along with at least one unit test on this
+
 * Migrate the information from the wiki (the Problem Statement and proposed feature list are particularly valuable) to Sphinx (or whatever documentation tool you decide on) so that it can be committed to source control. 
-* Create README.md with info on how to set up development environment for new contributors
 * Verify Installation of tools & libraries via tutorial tasks (and similar "hello world"-esque tests)
     * node.js
     * Browserify
@@ -13,13 +10,19 @@ Here be the Project Plan and a timeline of goals for the project to be completed
 
 # Sprint 1: 9/22/14-9/26/14
 * Mock up UI for committing new version of document
-* Start on repository initialization/creation given a document
-* Create basic node.js server on VM that hosts basic Web page (to be used for accessing UI at a later point in time)
+* Create CLI which prints out library versions 
+    * Support a -v command that prints out the version of js-git and exits, along with a unit test on this
+    * Support a status command that prints whether or not a git repository exists in your current working directory, along with at least one unit test on this
+* Create README.md with info on how to set up development environment for new contributors
+* Investigate ways to keep track of repository metadata
+    * Generation order
+    * Tag information
+    * Attribute information
 
 # Sprint 2: 9/26/14-10/3/14
 * Further UI mockups
-* Render a document given a repository
-* Refine Command-line level tool
+* Start on repository initialization
+* Finalize repository structure & metadata tracking
 
 # Sprint 3: 10/3/14-10/10/14
 * Begin rough UI integration with calls that already exist
