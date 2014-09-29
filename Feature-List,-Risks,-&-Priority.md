@@ -1,11 +1,9 @@
 # Features
 ## Initialize/Create a repository with a structured document
 ### Description
-Users should be able to create a Git repository with Psychic-Octo-Robot by giving it an HTML document, and telling it to create the repository. The user should also be able to configure which remote (i.e. GitHub, vs. private Git repo) to create, as well as whether it should be public or private.
-### Risks
-This could run into issues with private repos, as users may have too many repos to have one document per repo, especially if they are going to be made private.
+Users should be able to create a Git repository with Psychic-Octo-Robot by giving it an HTML document, and telling it to create the repository. 
 
-**Risk Level:** Medium (Large problem, not likely to happen as we are going to address it beforehand)
+**Risk Level:** Medium
 ### Priority
 1
 
@@ -33,7 +31,7 @@ This may be automatically done in the previous feature, more requirements gather
 ## View differences between revisions of a document
 ### Description
 Users should see a well-defined and obvious diff between the old revision and the new revision, ideally rendering the HTML in a manner that lets them see the webpage before and after the change.
-### Risks
+**Risk Level:** Medium
 There could be some difficulty with _how_ we note the changes, as color changes could be unnoticeable depending on what the CSS of the page is meant to be.
 ### Priority
 3
@@ -43,8 +41,8 @@ If users can't see the differences between revisions of the document, then the t
 ## Accept/Reject capability for merge conflicts
 ### Description
 Users should be able to view any conflicts that come up in an attempted merge, select which version they would like to be used, and then approve the merge, all via a web-based UI.
-### Risks
-Even current merge conflict tools are confusing, so there could be some difficulty in making the UI in such a way that is clear to all users and yet still has the power that is needed to solve merge conflicts.
+**Risk Level:** High
+Even current merge conflict tools are confusing, so there could be some difficulty in making the UI in such a way that is clear to all users and yet still has the power that is needed to solve merge conflicts. This will require a user interface that properly handles merging.
 ### Priority
 6
 
@@ -53,7 +51,7 @@ This feature matters, but users could always just prevent merge conflicts from e
 ## Line-by-line Pull Requests
 ### Description
 Users should be able to send requests to other contributors of a repository to review and approve their changes made to a document. Reviewers should be able to view the changes, approve, deny, and comment on changes that are in that diff.
-### Risks
+**Risk Level:** Low
 Finding a solid way to turn a GitHub pull request into a form that is easily view-able via Psychic-Octo-Robot's diff viewer could be an interesting challenge. That being said, there are plenty of options, so not much risk overall.
 ### Priority
 5
@@ -63,9 +61,9 @@ Pull requests and reviews are critical to any form of document creation, whether
 ## Commit new revisions of a document to a branch
 ### Description
 A major function of Git is the ability to branch off of a repo and make changes that don't block the pipeline for other people. As such, we want to allow users to branch off of individual sections, as well as the document as a whole, and then allow them to make changes to make individual little changes to these branches.
-### Risks
+**Risk Level:** Medium
 Deciding what the right action regarding editing sections that are in a branch or not in a branch is a bit complex, so there is some risk that whatever choice we make might not be intuitive to a large number of people that we don't have access to when user-testing.
 ### Priority
 4
 
-Branching is super critical to git and Psychic-Octo-Robot; we have to have it right after basic committing and repository setup.
+This may be pushed to do lack of expected use and understanding.
