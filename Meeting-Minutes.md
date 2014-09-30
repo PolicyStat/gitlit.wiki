@@ -225,5 +225,34 @@ Timeline:
 
 * Talked about the file structure decision
 
-Next meeting:
-* 
+
+# Client Meeting Tuesday, Sept. 30, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Wes
+Agenda:
+1. Status Report
+  a.	How things are going
+  b.	Projected problems/issues, if any
+2. GUID discussion
+  a.	Forcing GUIDs to guarantee section matching
+  b.	Options if we don’t force GUIDS
+3. Timeline Goals
+  a.	Our Timeline is currently decent for priority of what to work on order wise, but not time wise. So we should get some date deadlines firmed up
+4. Table-based vs. Name-based construction order
+  a.	We’ve had some discussion on the GitHub docs, but let’s talk about it in-person as well
+  b.	This could take a while, so we will want to do this last
+5. Closing comments/concerns
+
+Notes:
+* Wes suggests Lexicographic ordering, but is in the same boat of experience as we are about it.
+* We need to move ahead with our project.
+
+On GUID Discussion:
+* Wes is ok with our idea of forcing IDs to each tag. We should use a data attribute to keep the most flexibility. 
+* Data -POR -GUID = bigHash
+
+On Timeline:
+* Suggests prioritizing most important tasks each week.
+* Setting deadlines. Set time commitments for each task.
+
+On Construction Order:
+* It would be simpler to do construction order on the front-end with lexicographic than the back-end.
