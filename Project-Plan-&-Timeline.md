@@ -29,13 +29,21 @@ Here be the Project Plan and a timeline of goals for the project to be completed
     * Metadata file structure
     * ID-generation method
 
-# Sprint 3: 10/3/14-10/10/14
-* Begin rough UI integration with calls that already exist
-* Create commits given a new document
+# Mini-Sprint 3: 10/3/14-10/10/14
+Since Rose Students have fall-break during this week, it is short for students, thus, this sprint is going to be smaller since not all the developers will be available to work.
+
+* Finish off any backlog tasks
+* Supplement unit tests
+* Begin file-generation from repository
+    * Read file directory into memory for HTML file generation
 
 # Sprint 4: 10/10/14-10/17/14
-* Begin on Merge tool for UI
-* Create branches and merge with a tool (Command line)
+* Continue file generation work
+    * Writing HTML from repo directory
+    * Generate after initialization with POR-id's
+* Add commit functionality
+    * Look into doing diffs between revisions
+    * Write new revision to Git repo
 
 # Sprint 5: 10/17/14-10/24/14
 * Refine UI tools
