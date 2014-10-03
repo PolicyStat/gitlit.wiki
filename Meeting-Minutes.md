@@ -201,7 +201,7 @@ Timeline:
 * Google "Node.js command line application"
 
 
-# Project Manager Meeting Friday, Sept. 19, 2014, 10:00am
+# Project Manager Meeting Friday, Sept. 26, 2014, 10:00am
 ### Present: Sydney, Devon, Ian, John, Sriram
 
 ### Notes taken:
