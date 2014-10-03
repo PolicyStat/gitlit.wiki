@@ -225,10 +225,10 @@ Timeline:
 
 * Talked about the file structure decision
 
-
 # Client Meeting Tuesday, Sept. 30, 2014, 1:30pm
 ### Present: Sydney, Devon, Ian, John, Wes
 Agenda:
+
 1. Status Report
   a.	How things are going
   b.	Projected problems/issues, if any
@@ -256,3 +256,8 @@ On Timeline:
 
 On Construction Order:
 * It would be simpler to do construction order on the front-end with lexicographic than the back-end.
+
+# Project Manager Meeting Friday, Oct. 3, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+
+### Notes taken:
