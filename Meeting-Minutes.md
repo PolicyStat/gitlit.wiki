@@ -261,3 +261,8 @@ On Construction Order:
 ### Present: Sydney, Devon, Ian, John, Sriram
 
 ### Notes taken:
+* Talked about current progress
+    * Since fall break is next week, we have a short week, thus, should we have a mini-sprint, or a slightly larger sprint that takes 2 weeks?
+    * Elected to have a mini-sprint to finish off any tasks on the backlog (i.e. metadata stuff) and then plan out the full sprint that follows up.
+
+* Sriram is going to check in with Wes and see how he feels about the project
