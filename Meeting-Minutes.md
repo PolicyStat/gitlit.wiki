@@ -266,3 +266,28 @@ On Construction Order:
     * Elected to have a mini-sprint to finish off any tasks on the backlog (i.e. metadata stuff) and then plan out the full sprint that follows up.
 
 * Sriram is going to check in with Wes and see how he feels about the project
+
+# Client Meeting Tuesday, Sept. 30, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Wes, Kyle
+Agenda:
+
+• Current Status
+    o What got done
+    o What didn't get done & why
+• Next Steps
+• Response from Tim Caswell regarding js-git capabilities
+    o How to move forward with affected features
+• Open questions/comments/concerns
+
+Notes:
+* Kyle will be taking Wes's place for the next 3 weeks.
+* Wes would like to see some examples in the docs turned into unit tests
+* Should split up functions to make writing unit tests easier:
+  - A function that generates what we want to write
+  - A separate function that creates the file representation
+  - A function that writes to the file
+* Not worried about js-git's lack of merge/diff yet, since we'll have to do our own custom diff anyways
+* Unit testing should be our priority right now, make sure we can turn any HTML document into our file structure and back.
+* Ignore insignificant whitespace, do not ignore significant whitespace
+* Estimating 8 hours per week per person of work
+* Come up with some system for recording hours, put hours in weekly meeting minutes.
