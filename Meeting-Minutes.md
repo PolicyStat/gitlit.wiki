@@ -267,7 +267,7 @@ On Construction Order:
 
 * Sriram is going to check in with Wes and see how he feels about the project
 
-# Client Meeting Tuesday, Sept. 30, 2014, 1:30pm
+# Client Meeting Tuesday, Oct. 7th, 2014, 1:30pm
 ### Present: Sydney, Devon, Ian, John, Wes, Kyle
 Agenda:
 
@@ -291,3 +291,16 @@ Notes:
 * Ignore insignificant whitespace, do not ignore significant whitespace
 * Estimating 8 hours per week per person of work
 * Come up with some system for recording hours, put hours in weekly meeting minutes.
+
+# Client Meeting Tuesday, Oct. 14th, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Kyle
+
+Notes:
+* Kyle's email: kyle.gibson@policystat.com
+* Issues with keeping track of text nodes. Possible solutions:
+  - Attribute that keeps track of its own tag and children's tags.
+  - Wrap html in our own tags that give them an ID
+  - Check out Python's C Elementary(?), LXML parser
+* Unit Tests should be smaller, have some test cases that are snippets
+  - Use fewer assertions in each test
+* Prioritize unit tests UNLESS the feature can be finished very quickly
