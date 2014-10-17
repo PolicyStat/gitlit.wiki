@@ -308,7 +308,11 @@ Notes:
 # Project Manager Meeting Friday, Oct. 17, 2014, 10:00am
 ### Present: Sydney, Devon, Ian, John, Sriram
 * Make sure that comments work
-
+* Also be sure to check bold tags, italics, etc.
+* Cases around tags that end later in a document are important 
+``` html
+<span>hello <bold>goodbye <div> this is neat </div> this is the end of the span </span> still bold </bold>
+```
 * Sriram thinks that the por-id tag insertion is a good (maybe the best way to handle it)
 
 
