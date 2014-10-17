@@ -307,5 +307,10 @@ Notes:
 
 # Project Manager Meeting Friday, Oct. 17, 2014, 10:00am
 ### Present: Sydney, Devon, Ian, John, Sriram
+* Make sure that comments work
+
+* Sriram thinks that the por-id tag insertion is a good (maybe the best way to handle it)
+
+
 
 ### Notes taken:
