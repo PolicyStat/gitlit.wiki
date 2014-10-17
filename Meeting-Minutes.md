@@ -310,7 +310,11 @@ Notes:
 * Make sure that comments work
 * Also be sure to check bold tags, italics, etc.
 * Cases around tags that end later in a document are important 
+    * See below
 * Sriram thinks that the por-id tag insertion is a good (maybe the best way to handle it)
+* Regarding parse5 issue, maybe look into xml parsers?
+    * Definitely talk to Wes & Kyle about this
+    * Maybe check for missing openings/closings beforehand, since that is likely easier
 
 ``` html
 <span>hello <bold>goodbye <div> this is neat </div> 
