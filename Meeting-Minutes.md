@@ -315,13 +315,13 @@ Notes:
 * Regarding parse5 issue, maybe look into xml parsers?
     * Definitely talk to Wes & Kyle about this
     * Maybe check for missing openings/closings beforehand, since that is likely easier
+* Update sprint plan page to be up-to-date
+    * Also plan up to the end of the quarter
 
 ``` html
 <span>hello <bold>goodbye <div> this is neat </div> 
 this is the end of the span </span> still bold </bold>
 ```
-
-
 
 
 ### Notes taken:
