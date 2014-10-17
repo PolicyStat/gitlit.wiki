@@ -304,3 +304,8 @@ Notes:
 * Unit Tests should be smaller, have some test cases that are snippets
   - Use fewer assertions in each test
 * Prioritize unit tests UNLESS the feature can be finished very quickly
+
+# Project Manager Meeting Friday, Oct. 17, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+
+### Notes taken:
