@@ -323,5 +323,36 @@ Notes:
 this is the end of the span </span> still bold </bold>
 ```
 
+# Client Meeting Tuesday, Oct. 14th, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Kyle
 
-### Notes taken:
+Agenda:
+1. Current Status
+   a. What got done last week
+   b. What didn’t get done last week
+   c. What are we doing this week (or at least, what’s planned so far)
+   d. Hours report for last sprint that ended last friday
+2. UI Workflows
+   a. They have been updated
+   b. Feedback from anyone?
+3. Next Feature after generation is completely finished
+   a. Discuss what the next “big feature” should be
+4. Finalize timeline for the rest of this quarter
+   a. What do we want to have done by the end of the quarter
+   b. What do we think we can have done
+5. ID tag discussion
+   a. Continue discussion from last week with thoughts from Sriram
+6. Comments, concerns, questions
+
+
+Notes:
+
+* On HTML Validation:
+  - If the user puts in faulty HTML we should simply throw an exception, letting them know that their tags are incorrect.
+
+* Plan for the rest of the quarter is to complete commit functionality and make significant progress on diff.
+* Giving ID's to text nodes would make keeping track of text documents easier but will cause problems for users.
+* Diff could have some sort of statistic showing what percentage of the document has changed.
+* We shouldn't use text-and-tail method until we know it works.
+* Maybe include test cases that reflect how text-and-tail method would work.
+
