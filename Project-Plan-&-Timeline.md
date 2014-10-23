@@ -34,6 +34,7 @@ Since Rose Students have fall-break during this week, it is short for students, 
 
 * Finish off any backlog tasks
 * Supplement unit tests
+* Refactor HTML-to-Repo code to be more unit testable
 * Begin file-generation from repository
     * Read file directory into memory for HTML file generation
 
@@ -41,22 +42,45 @@ Since Rose Students have fall-break during this week, it is short for students, 
 * Continue file generation work
     * Writing HTML from repo directory
     * Generate after initialization with POR-id's
-* Add commit functionality
-    * Look into doing diffs between revisions
-    * Write new revision to Git repo
+* Create UI workflows to show example scenarios of how users would interact with the tool
 
 # Sprint 5: 10/17/14-10/24/14
-* Refine UI tools
-* Create branches of sections & subsections
+* Refine UI workflows
+* Refactor Repo-to-HTML code to be more unit testable
+* Supplement unit tests
+    * Add any missing unit tests for HTML-to-repo
+    * Add unit tests for Repo-to-HTML
+* Investigate ways to keep track of text node ordering
+    * XML-style text-tail tracking
+    * Adding custom tags around text nodes with id information
+
 
 # Sprint 6: 10/24/14-10/31/14
-* Pull requests (Command line)
-* UI for Diffs
+* Decide on way to keep track of text nodes
+* Finalize repo-to-HTML generation
+* Continue supplementing unit tests
+    * Add any missing unit tests for pre-existing features
+    * Begin adding commit unit tests
+* Basic commit functionality
+    * Adding commit to js-git repo
+    * Updating files in repo to represent the most up-to-date file
 
 # Sprint 7: 10/31/14-11/7/14
-* UI refinement for Diffs
-* Begin on UI for Pull requests
+* Finalize commit functionality
+* Unit tests
+    * Add any missing unit tests for pre-existing features
+    * Begin adding diff unit tests
+* Begin diff feature work
+    * Set up CLI command for diff with args
+    * Investigate shelling out to git & grabbing output vs. completely custom diffing
 
 # Sprint 8: 11/7/14-11/14/14
-* Acceptance testing
-* Add parser for XML
+* Finalize decision for diffing: custom diffing vs. git diffing
+    * If custom diffing, enumerate "features" and functionality that needs to exist in diffing
+* Unit tests
+* Continue diff feature work
+    * Based on decision, begin implementation
+        * Work on first set of "features" for custom diffing
+    * Add diffing to commit command (when commit, at least display a diff) 
+
+# End of Fall Quarter for Rose Students
