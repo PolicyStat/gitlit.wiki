@@ -358,4 +358,11 @@ Notes:
 
 # Project Manager Meeting Friday, Oct. 24, 2014, 10:00am
 ### Present: Sydney, Devon, Ian, John, Sriram
-* Stuff
+* Discussed findings of XML-tag-tail & custom tags
+    * Sriram thinks: "Thinking of it from an edited standpoint, just showing changes as basic as possible would be usable and certainly give reasonable visibility of the change." 
+    * Ian: Google wrote an awesome javascript text comparison API and that would *awesome* to use for our own diffs, as it tells you lots about the text differences & is way more granular that we would need.
+* What are we doing next week
+    * Going to get started on commits
+    * More UI workflow work
+* Talked about what our plan for the rest of the quarter
+* Near the end of the quarter going to meet with Steve to help transition to him in the Winter.
