@@ -356,3 +356,6 @@ Notes:
 * We shouldn't use text-and-tail method until we know it works.
 * Maybe include test cases that reflect how text-and-tail method would work.
 
+# Project Manager Meeting Friday, Oct. 24, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+* Stuff
