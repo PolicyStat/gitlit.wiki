@@ -323,7 +323,7 @@ Notes:
 this is the end of the span </span> still bold </bold>
 ```
 
-# Client Meeting Tuesday, Oct. 14th, 2014, 1:30pm
+# Client Meeting Tuesday, Oct. 21th, 2014, 1:30pm
 ### Present: Sydney, Devon, Ian, John, Kyle
 
 Agenda:
@@ -366,3 +366,22 @@ Notes:
     * More UI workflow work
 * Talked about what our plan for the rest of the quarter
 * Near the end of the quarter going to meet with Steve to help transition to him in the Winter.
+
+# Client Meeting Tuesday, Oct. 28th, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Kyle
+
+Agenda:
+1. Current status
+2. XML-text-tail vs custom tags discussion
+   a. Results of going through cases
+   b. Relation to future features
+   i. Diffs & how we are going to do them
+   c. Decide on what we should do
+3. Js-git & saving repos to disk: Concerns
+4. Closing comments/concerns/questions
+
+Notes:
+* We voiced our concerns about saving to disk with Js-git. Agreed to move forward until we know more about the issue.
+* Kyle suggests letting git do most of the work while we interpret what it gives us.
+* Reduce the amount of work that the user has to do to as little as possible.
+* Need Wes' opinion on the importance of moves.
