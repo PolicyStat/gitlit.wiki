@@ -388,3 +388,13 @@ Notes:
 
 # Project Manager Meeting Friday, Oct. 31, 2014, 10:00am
 ### Present: Sydney, Devon, Ian, John, Sriram
+
+* Status report on commits
+* Discussed decisions about diffs, text-tail, and custom tags
+* Sriram wants to come up with concrete tasks for commits and diffs for the rest of the quarter
+    * Assign tasks to each person to have done by the end of the quarter.
+* Add cards for shelling out
+
+* Look into Javascript Drag & Drop for files as opposed to file selection form
+* Email Sriram about what happens at the meeting
+* Doing tree comparisons would likely be better since no Git dependency
