@@ -385,3 +385,6 @@ Notes:
 * Kyle suggests letting git do most of the work while we interpret what it gives us.
 * Reduce the amount of work that the user has to do to as little as possible.
 * Need Wes' opinion on the importance of moves.
+
+# Project Manager Meeting Friday, Oct. 31, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
