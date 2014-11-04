@@ -399,7 +399,7 @@ Notes:
 * Email Sriram about what happens at the meeting
 * Doing tree comparisons would likely be better since no Git dependency
 
-# Client Meeting Tuesday, Oct. 28th, 2014, 1:30pm
+# Client Meeting Tuesday, Nov. 4th, 2014, 1:30pm
 ### Present: Sydney, Devon, Ian, John, Kyle
 
 Agenda:
