@@ -398,3 +398,42 @@ Notes:
 * Look into Javascript Drag & Drop for files as opposed to file selection form
 * Email Sriram about what happens at the meeting
 * Doing tree comparisons would likely be better since no Git dependency
+
+# Client Meeting Tuesday, Oct. 28th, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Kyle
+
+Agenda:
+1. Current Status
+2. Js-git & shelling out to Git
+   a. Current status
+   b. Issues with js-git & saving repository objects
+3. Diff discussion (this is pretty hefty so I suspect this will be most of the meeting)
+   a. Git interpreting vs. Custom diffing
+      i. Git interpreting
+      ii. Custom diffing
+   b. Move detection
+      i. Do we care about detecting moves vs. inserts & deletes
+      ii. How intelligent do we want to be about it?
+      iii. If we do care, XML text-tail OR custom tags?
+   c. Sriram’s opinion
+4. Comments/Concerns/Questions
+
+Notes:
+- Add a ReadMe with description of features and a changelog of pull requests/feature updates
+- Look at Travis-CI, Terrerium.
+- Before we start Diffs we need to make sure that HTML-to-repo and back to HTML is sound enough to continue building off of it.
+
+On pre-tags:
+- Include pre-tags when converting to repo/html
+- Look into pretty-printers for this
+
+On Moves:
+- Custom tree-diffing algorithm is out of our scope and we should avoid this.
+- We care enough about move detection and having tagging to let git do its heuristic text comparison for us.
+
+On js-git:
+- js-git does not have the functionality we need for manipulating commits.
+  * Commit does not write to anything
+- We'd need a serializer to save js-git repository to disk.
+- We either shell out to git or start making additions to js-git.
+- Possible new task: write an api to save the repo to disk.
