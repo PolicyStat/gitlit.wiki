@@ -437,3 +437,14 @@ On js-git:
 - We'd need a serializer to save js-git repository to disk.
 - We either shell out to git or start making additions to js-git.
 - Possible new task: write an api to save the repo to disk.
+
+# Project Manager Meeting Friday, Nov. 7, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+
+* Discussed current state of project
+* Discussed meeting with Wes & Kyle
+
+* We should try to get commits and the finalization of the structure by Monday so that Wes can review us on it
+* Doing moves could be nearly impossible in computational complexity if we do it heuristics based comparison
+    * Better to just do deletes and inserts, and then figure out whether we want moves
+* Be sure to update trello
