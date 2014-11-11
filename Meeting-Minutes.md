@@ -464,7 +464,7 @@ Agenda:
 3. Comments/Concerns/Questions
 
 Notes:
-- things not covered by test cases: commits, comments, missing files, special tags (<br>), compare input file to output file in integration tests
+- things not covered by test cases: commits, comments, missing files, special tags (break tags), compare input file to output file in integration tests
 - Rewrite ReadMe to be user friendly for people unfamiliar with our software.
 - Writing our own diff algorithm would not be difficult if we just look for inserts/deletes. The difficulty comes with determining the type of the change, whether a change is just an edit or a bigger change. 
 - Patch generation algorithm is where the challenge is.
