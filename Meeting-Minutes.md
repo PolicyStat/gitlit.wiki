@@ -400,7 +400,7 @@ Notes:
 * Doing tree comparisons would likely be better since no Git dependency
 
 # Client Meeting Tuesday, Nov. 4th, 2014, 1:30pm
-### Present: Sydney, Devon, Ian, John, Kyle
+### Present: Sydney, Devon, Ian, John, Kyle, Wes
 
 Agenda:
 1. Current Status
@@ -448,3 +448,25 @@ On js-git:
 * Doing moves could be nearly impossible in computational complexity if we do it heuristics based comparison
     * Better to just do deletes and inserts, and then figure out whether we want moves
 * Be sure to update trello
+
+# Client Meeting Tuesday, Nov. 11th, 2014, 1:30pm
+### Present: Sydney, Devon, Ian, John, Kyle, Wes
+
+Agenda:
+1. Current Status
+2. Diff discussion (this is pretty hefty so I suspect this will be most of the meeting)
+   a. Git interpreting vs. Custom diffing
+      i. Git interpreting
+      ii. Custom diffing
+   b. Move detection
+      i. Reminder: just going to start with insert/delete, if we can, do moves later
+   c. Sriram’s opinion
+3. Comments/Concerns/Questions
+
+Notes:
+- things not covered by test cases: commits, comments, missing files, special tags (<br>), compare input file to output file in integration tests
+- Rewrite ReadMe to be user friendly for people unfamiliar with our software.
+- Writing our own diff algorithm would not be difficult if we just look for inserts/deletes. The difficulty comes with determining the type of the change, whether a change is just an edit or a bigger change. 
+- Patch generation algorithm is where the challenge is.
+- Look into chaining smaller commits.  i.e. if two similar text nodes were swapped, do a commit for moving one node, and another commit for moving the other.
+- Determining the difference between insert/delete and edit, or move and change would be the hardest part.
