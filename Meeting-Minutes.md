@@ -470,3 +470,16 @@ Notes:
 - Patch generation algorithm is where the challenge is.
 - Look into chaining smaller commits.  i.e. if two similar text nodes were swapped, do a commit for moving one node, and another commit for moving the other.
 - Determining the difference between insert/delete and edit, or move and change would be the hardest part.
+
+# Project Manager Meeting Friday, Nov. 14, 2014, 10:00am
+### Present: Sydney, Devon, Ian, John, Sriram
+
+* Discussed Meeting with Wes & Kyle
+    * They feel doing diffing through tree comparisons is *possible*, but has a lot to do, so difficult
+* Comment tests
+    * Ready to do this, not quite done yet
+* Added table for what test cases are covered for visibility
+* Be sure to email Wes & Kyle to make sure that they know we aren't going to meet the next two weeks
+    * Make meeting times with Steve & Wes for next quarter
+* Might want to walk down directory & do diff on each file, making a diff tree
+* Parting is such sweet sorrow
