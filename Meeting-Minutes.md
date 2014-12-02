@@ -485,9 +485,9 @@ Notes:
 * Parting is such sweet sorrow
 
 # Client Meeting Tuesday, Dec. 2nd, 2014, 3:30pm
-### Present: Devon, Kyle, Wes
+### Present: Sydney, Devon, Kyle, Wes
 
-Agenda: Fix formatting later
+Agenda:
 - Review of current status
     - Where are we
     - Next goals
@@ -530,3 +530,18 @@ Notes:
     - Other stuff is plenty of work
     - Probably difficult to get to
     - So just save until we are totally good with other stuff
+
+# Project Manager Meeting Friday, Dec. 2, 2014, 4:20PM
+### Present: Sydney, Devon, Steve
+
+* Jordon is able to join if he wants, but that is up to him and whether other teams need
+* We need to do some warm-up work and some testing-type work for this sprint to get some things ready for diffs
+* Sprints are going to start and end on Tuesdays
+* Going to do real-life tests on their documents to find any issues
+* Personal journals & goals for this quarter
+    * in email he sent & paper
+* Goal is to make the product "complete" by the end of this quarter, maintenance and stuff for next quarter, some new features fall into this.
+* There may be some time where we need to video us working on the project
+    * This would likely be in the library, need to see how that works out
+    * Shouldn't change our process, if they don't like it, too bad
+* Steve wants the journals and hours chart on each Tuesday
