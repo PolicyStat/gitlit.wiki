@@ -488,28 +488,28 @@ Notes:
 ### Present: Devon, Kyle, Wes
 
 Agenda: Fix formatting later
-1. Review of current status
-    a. Where are we
-    b. Next goals
-    c. New things about this quarter
-        i. Sprints should be nicer to track since both meetings are on the same day
-2. John no longer on team
-    a. What does this change?
-        i. Discuss workload & project goals, see if they need to be revised with new team size
-    b. Might be able to get another person
-        i. Jordon Phillips is another student who is looking to join a team for Senior Project, so we might be able to get him on
-        ii. Doing this might slow down development a bit at first to get him up-to-speed (or at least, he might not contribute a bunch at the start)
-3. Ready to move on to diffs?
-    a. Are we satisfied with our testing & where we are at with what we have done?
-4. Goals for this sprint
-    a. Test cases missed (or possibly in-flight)
-        i. Comment tests
-        ii. Self-closing tags
-    b. Test cases for diffs
-    c. Calling git diff & getting the output
-    d. Starting on parsing
-        i. Probably basics like identifying the type of change (add/delete) & location
-5. Questions/Comments/Concerns
+- Review of current status
+    - Where are we
+    - Next goals
+    - New things about this quarter
+        - Sprints should be nicer to track since both meetings are on the same day
+- John no longer on team
+    - What does this change?
+        - Discuss workload & project goals, see if they need to be revised with new team size
+    - Might be able to get another person
+        - Jordon Phillips is another student who is looking to join a team for Senior Project, so we might be able to get him on
+        - Doing this might slow down development a bit at first to get him up-to-speed (or at least, he might not contribute a bunch at the start)
+- Ready to move on to diffs?
+    - Are we satisfied with our testing & where we are at with what we have done?
+- Goals for this sprint
+    - Test cases missed (or possibly in-flight)
+        - Comment tests
+        - Self-closing tags
+    - Test cases for diffs
+    - Calling git diff & getting the output
+    - Starting on parsing
+        - Probably basics like identifying the type of change (add/delete) & location
+- Questions/Comments/Concerns
 
 
 Notes:
