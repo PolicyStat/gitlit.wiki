@@ -485,7 +485,7 @@ Notes:
 * Parting is such sweet sorrow
 
 # Client Meeting Tuesday, Dec. 2nd, 2014, 3:30pm
-### Present: Sydney, Devon, Kyle, Wes
+### Present: Devon, Kyle, Wes
 
 Agenda: Fix formatting later
 1.	Review of current status
@@ -513,3 +513,20 @@ i.	Probably basics like identifying the type of change (add/delete) & location
 
 
 Notes:
+- John is no longer on team
+    - Devon: Not critical, but would be nice
+    - Wes: If they are compentent, if worth the overhead, then sure, leaving it to us. GREAT VERIFICATION, "outside eyes"
+    - difference in productivity should be very small
+- Good on just coming up with automated tests, we should try to just use the project on real documents
+    - If we find broken behavior, then write tests for that
+- For this sprint:
+    - Set up as actual project
+    - add missing test cases (comments, etc.)
+    - use as actual tool try to break
+    - Commit test cases
+    - great for warm-up sprint
+
+- Little diff work
+    - Other stuff is plenty of work
+    - Probably difficult to get to
+    - So just save until we are totally good with other stuff
