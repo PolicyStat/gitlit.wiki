@@ -545,3 +545,5 @@ Notes:
     * This would likely be in the library, need to see how that works out
     * Shouldn't change our process, if they don't like it, too bad
 * Steve wants the journals and hours chart on each Tuesday
+* Steve's GitHub username is: schenoweth (might be it).
+* Steve's Rose email works for ID on Trello, try that out
