@@ -547,3 +547,20 @@ Notes:
 * Steve wants the journals and hours chart on each Tuesday
 * Steve's GitHub username is: schenoweth (might be it).
 * Steve's Rose email works for ID on Trello, try that out
+
+# Project Manager Meeting Friday, Dec. 9, 2014, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* Talked about meeting & what we did this week
+    * Talked about features this week
+    * Ran our project on HTML documents and found bugs
+        * Quotes
+        * &lt; and other ampersand stuff
+    * Packaged our project for NPM and stuff
+* What Wes wants next
+    * Fix any remaining issues
+    * Start on diffs
+        * Start on diffs with the goal of aiming at the end-goal of Pull-requests and Merging
+* Videoing our meetings
+    * This week or next week
+    * Need to schedule the room for us to meet there 
