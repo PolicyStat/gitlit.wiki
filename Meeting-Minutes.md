@@ -564,3 +564,16 @@ Notes:
 * Videoing our meetings
     * This week or next week
     * Need to schedule the room for us to meet there 
+
+# Project Manager Meeting Friday, Dec. 16, 2014, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* Talked about meeting & what we did this week
+    * Talked about features this week
+    * Went over Trello Cards and Repo for Steve's visibility into what we're doing and have done, etc.
+* Talked about being blocked by Git Diff
+    * Going to poke around the git diff to see if we can get it to work
+    * Have our own algorithm in the worst case.
+* Talked about what we each did this sprint
+* Going to do our video-ing this Thursday
+* Merry Arbor Day and a New Year
