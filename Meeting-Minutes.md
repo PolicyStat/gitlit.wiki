@@ -614,3 +614,15 @@ Discussion:
      - Kyle's suggestion: go back and work on minimization after diffs are user facing
 - Concerns
   - get heading toward usable, good UI asap
+
+
+# Project Manager Meeting Friday, Dec. 16, 2014, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* Talked about where our journals were and stuff
+* Talked about current status of the project
+    * Direction for where we're going next
+    * Get the most basic diffs, and get the ability to merge changes in that are usable by a user
+* Steve thinks that we should have some regression tests that will show that we are making strictly forward progress with diffs
+* Talked about whether we think we'll get to the final state Wes wants by the end of the quarter
+    * Final state being the ability to view and select differences in a mergetool for the rendered HTML
