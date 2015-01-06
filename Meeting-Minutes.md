@@ -577,3 +577,40 @@ Notes:
 * Talked about what we each did this sprint
 * Going to do our video-ing this Thursday
 * Merry Arbor Day and a New Year
+
+# Client Meeting Tuesday, Jan. 6th, 2015, 3:30pm
+### Present: Sydney, Devon, Kyle, Wes
+
+Agenda:
+ - Review current status (fixed executable, got output of git diff)
+ - Trouble with parse5 stuff
+ - Next steps:
+   - begin diff algorithm 
+   - improve diff tests
+   - work on getting parse5 things working correctly
+ - Diff algorithm:
+   - look at each "granule"
+   - find the "match" of the granule (node, text, tagged, etc.)
+   - determine and classify changes that are observed
+
+Discussion:
+ - possible solutions to parser/serializer problem
+   - Wes' suggestion: partially deserialize nodes as needed from parse5 object to obtain html text
+   - other (more laborious) idea: keep both parse5 object and our object and use both to maintain encoded entities
+ - next steps
+   - turn output to objects to detect differences
+   - improving diff testing to give examples of exactly how it should work
+ - comments/concerns
+   - only tracking body changes 
+     - possibly a simpler route
+     - may fit better with users' needs
+     - ultimately, including head is a trivial amount of extra work
+   - how to go about doing the diffing
+     - can get git output, but still needs to be interpreted
+     - first, get granules. second, see what changed and match where it exists.
+     - minimize differences to avoid looking at changes that don't matter
+     - if it's only a rename do nothing (it gets renamed every time)
+     - note changes and report them
+     - Kyle's suggestion: go back and work on minimization after diffs are user facing
+- Concerns
+  - get heading toward usable, good UI asap
