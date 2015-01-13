@@ -637,3 +637,16 @@ Discussion:
 * Displaying output
      * Think of format soon, organizing the data will not be trivial
      * Mock up a concrete representation -- give precise output from the diff
+
+# Project Manager Meeting Tuesday, January 13th, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* Conceptual week
+    * Ian and Devon spent lots of time thinking about how the diff info can be used to for a mergetool type usage
+* Sydney wrote more test cases, but they need to be resolved with what the output of the diff functionality would be
+* Explained the way the diff info would be usable for the mergetool
+    * Use the diff to generate old and new versions of the file, and show it to the user to cherry-pick
+* For Week 10 demo-thing
+    * Wes and Kyle are happy with CLI-level stuff and making it actually work
+    * Might be worthwhile to think if we want to invest time into a GUI to make it look nice.
+* Showed demo to Steve of what we have so far
