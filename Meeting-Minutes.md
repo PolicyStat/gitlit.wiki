@@ -626,3 +626,14 @@ Discussion:
 * Steve thinks that we should have some regression tests that will show that we are making strictly forward progress with diffs
 * Talked about whether we think we'll get to the final state Wes wants by the end of the quarter
     * Final state being the ability to view and select differences in a mergetool for the rendered HTML
+
+# Client Meeting Tuesday, Jan. 13th, 2015, 3:30pm
+### Present: Sydney, Devon, Kyle, Wes
+
+* Diffing progress 
+    * Last sprint, more time was spent looking at diff output to make sense of how it can be useful.
+    * For each diff ran, git will report diff for each file. Parsing individual diffs allows the body to be split into old version and new version of the file. Allows for sentence-level granularity with new lines inserted after punctuation.
+    * For metadata files changed, the diffing will have to be done somewhat by hand.
+* Displaying output
+     * Think of format soon, organizing the data will not be trivial
+     * Mock up a concrete representation -- give precise output from the diff
