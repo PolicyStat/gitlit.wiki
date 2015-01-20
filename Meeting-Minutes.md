@@ -650,3 +650,34 @@ Discussion:
     * Wes and Kyle are happy with CLI-level stuff and making it actually work
     * Might be worthwhile to think if we want to invest time into a GUI to make it look nice.
 * Showed demo to Steve of what we have so far
+
+# Client Meeting Tuesday, Jan. 20th, 2015, 3:30pm
+### Present: Sydney, Devon, Ian, Kyle, Wes
+
+* Diffing progress
+     * Basic diffing is finished
+     * returns list of objects for diff info (content, type, parent, children)
+     * need to examine metadata files for "real" edits (not just name changes)
+     * default diff threshold 50% (-M) 
+     
+* Side-by-side display
+     * for rendering html: abandon header, extract from bodies and display in page on L and R
+     * tested period and inserted new line
+
+* Concerns
+     * algorithms used by diff (similarity index)
+     * Patience - not strict enough, other algo even less detailed
+     * for text use something more intelligent than plain character comparison
+     * proposed threshold: 60%
+     * just worry about body for diff selection and display
+     * default to pick new head edits
+     * try to support multiple versions of git and document which are supported
+
+* Next steps
+     * add more test cases for insert/delete
+     * rename cases
+     * looking into using diff output to display to user (highest priority)
+          * save to disk JSON of user's decisions
+          * use that to communicate btw browser and CLI
+     * logic associated with split diff (highest priority)
+ 
