@@ -676,8 +676,20 @@ Discussion:
 * Next steps
      * add more test cases for insert/delete
      * rename cases
+         * lower priority
      * looking into using diff output to display to user (highest priority)
           * save to disk JSON of user's decisions
           * use that to communicate btw browser and CLI
      * logic associated with split diff (highest priority)
  
+# Project Manager Meeting Tuesday, January 20th, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* What's left to do?
+    *Have basic diffing working
+    *Just need to get diff into a viewable state, and make it usable
+* What does Wes want between now and 10th week?
+    *Identifying important changes
+    *Might be hilariously difficult
+* Getting a user experience ready for 10th week demo
+* Discussed what we're doing this next week
