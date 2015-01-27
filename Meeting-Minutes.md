@@ -708,3 +708,9 @@ Discussion:
     * don't care about attributes/css at all -- assume there are none or perhaps add a background color to signify a change occurred
     * Kyle's idea: render lists ahead of time then split them up
     * proposal: illustrate differences between raw html instead
+
+# Project Manager Meeting Tuesday, January 27th, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* Ian's 10/10 product pitch
+* Discussed what Wes wants regarding diffs & displaying them 
