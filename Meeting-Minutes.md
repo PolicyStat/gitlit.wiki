@@ -693,3 +693,18 @@ Discussion:
     *Might be hilariously difficult
 * Getting a user experience ready for 10th week demo
 * Discussed what we're doing this next week
+
+# Client Meeting Tuesday, Jan. 27th, 2015, 3:30pm
+### Present: Sydney, Devon, Ian, Kyle, Wes
+
+* Status report
+    * diff testing (moves, need to add test for small edit)
+    * new and old versions lining up prepped for
+    * basic rendering of old and new versions
+
+* Concerns
+    * trouble with using tables - lists specifically, and representing tables themselves
+    * merits of resizing vs table structure
+    * don't care about attributes/css at all -- assume there are none or perhaps add a background color to signify a change occurred
+    * Kyle's idea: render lists ahead of time then split them up
+    * proposal: illustrate differences between raw html instead
