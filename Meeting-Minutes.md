@@ -714,3 +714,28 @@ Discussion:
 
 * Ian's 10/10 product pitch
 * Discussed what Wes wants regarding diffs & displaying them 
+
+# Client Meeting Tuesday, Feb. 3rd, 2015, 3:30pm
+### Present: Sydney, Devon, Ian, Kyle
+
+* What got done:
+    * Displays diffs!
+        * Caveat: bug with unwrapped text nodes next to tags
+        * Solution to be implemented: toss text nodes in spans
+    * Content additions and deletions
+
+* Next steps
+    * Tackle lists ASAP (divs will not break lists inside li tags)
+    * Then highlighting
+    * Display in browser: have them open our html page (includes js file) in their browser. Use js to dump needed info in there by saving as global variables. Other option: script type 'text/json' and be able to reference that way, always another {document in features area}
+    * Add tags around text nodes
+    * Add javascript buttons (or maybe just nice radios) for picking changes (force 100% accept/reject for all diff granules)
+    * Testing for rendering on
+        * converting JSON back and forth
+        * mainly test boundaries of the JSON in/out
+        * phantom.js or selenium (look at options)
+    * Add functionality to save diff choices like a new commit
+
+* Concerns
+    * Report more than just content changes, i.e. tag changes
+    * Offer info in an optional way ex. mouse over 
