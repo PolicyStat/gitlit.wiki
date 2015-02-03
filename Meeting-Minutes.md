@@ -739,3 +739,13 @@ Discussion:
 * Concerns
     * Report more than just content changes, i.e. tag changes
     * Offer info in an optional way ex. mouse over 
+
+# Project Manager Meeting Tuesday, February 3rd, 4:20PM
+### Present: Sydney, Devon, Ian, Steve
+
+* Discussed the tag-level and attribute-level changes with regards to future.
+* Discussed problem and solution with lining up text nodes.
+* Talked about getting the diff and "merge" features finished
+* Need to make slide for poster by Monday of 10th week (2/16)
+* Need to email Lynn to make sure project description and such is up-to-date
+* Likely need to go back and document everything until it is in the grave
