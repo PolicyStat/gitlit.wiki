@@ -749,3 +749,39 @@ Discussion:
 * Need to make slide for poster by Monday of 10th week (2/16)
 * Need to email Lynn to make sure project description and such is up-to-date
 * Likely need to go back and document everything until it is in the grave
+
+# Client Meeting Tuesday, Feb. 10th, 2015, 3:30pm
+### Present: Sydney, Devon, Ian, Wes, Kyle
+
+* What got done:
+    * Lining stuff up is better (resolved 'absolute' attribute problem)
+    * Radio buttons by each insertion/deletion
+    * Testing investigation
+
+* What didn't get done
+    * Transmitting JSON data from page -- for seeing what's been selected for merge
+    * Testing
+
+# Project Manager Meeting Tuesday, Feb. 10th, 2015, 3:57pm
+### Present: Sydney, Devon, Ian, Steve
+
+* Emailed Lynn with project profile corrections
+* Almost done with merge
+
+# Client Meeting Tuesday, Feb. 17th, 2015, 3:30pm
+### Present: Sydney, Devon, Ian, Kyle
+
+* Worked on GUI part of diff feature -- effectively done
+    * issues with chrome -- calculates height before css has loaded
+    * works in IE and Firefox
+    * try using JQuery '.height'
+* Merging output still needs to be done
+* Need to add business logic
+* Send slide to Kyle+Wes
+
+# Project Manager Meeting Tuesday, Feb. 10th, 2015, 3:57pm
+### Present: Sydney, Devon, Ian, Steve
+
+* "try to look nice tomorrow"
+* write a reflective summary of the quarter
+* show up a little early
