@@ -785,3 +785,18 @@ Discussion:
 * "try to look nice tomorrow"
 * write a reflective summary of the quarter
 * show up a little early
+
+# Client Meeting Tuesday, Mar. 11th, 2015, 2:50pm
+### Present: Sydney, Devon, Ian, Wes
+
+* New ideas for things for a new quarter
+    * Maintenance -- adding little things here and there, making the project self-sustainable 
+    * add support for modifications
+    * note tag changes
+    * clean up and refactoring for better design
+    * modularize system for additional file type plugins -- Wes is doubtful of usefulness
+    * documentation and tutorial
+
+* This sprint:
+    * diff features -- use different highlighting (green insert, red delete, yellow mod, violet move)
+    * start on documentation
