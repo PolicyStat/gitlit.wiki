@@ -12,10 +12,19 @@ In this case:
 <repo name> is the desired name of the repository. [example: htmlFileRepo]
 
 From here, it's time to commit a modified file to the initialized repository:
+gitlit commit <file> <repo location> <commit message>
 
+In this case:
+<file> is the path to the file along with the file itself. [example: subFolder/htmlFile.html]
+<repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/]
+<commit message> is the desired message to go with the commit of the file. [example: 'changed the page header']
 
+Now it's time to check out the file and have it put back together from the deconstruction in the repository:
+gitlit write <repo location> <output file>
 
-
+In this case:
+<repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/]
+<output file> is the path to the file along with the file itself should be located. [example: subFolder/htmlFile.html]
 
 
 
