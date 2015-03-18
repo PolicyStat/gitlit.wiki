@@ -1,6 +1,6 @@
 Welcome to the psychic-octo-robot wiki!
 
-[Getting Started](https://github.com/PolicyStat/psychic-octo-robot/wiki/Problem-Statement) 
+[Introduction](https://github.com/PolicyStat/psychic-octo-robot/wiki/Problem-Statement) 
 
 [Feature Descriptions](https://github.com/PolicyStat/psychic-octo-robot/wiki/Feature-List,-Risks,-&-Priority) 
 
