@@ -30,14 +30,18 @@ Now navigate to the diff folder and into the sub-folder for the repository, and 
 Use this to visually determine what to keep and what to revert to the previous version.
 When you save the file, place it in a location in an easily by the interface.
 
+Now that the difference tool has done it's job, there should be a diff file available from the previous step.
+Run the merge command on the file to produce a merged file ready for commits:
+gitlit merge <merge file> <output location>
 
-
+In this case:
+<merge file> is the location for the merged file from the previous step. [example: diffFolder/diffFile.json]
+<output location> is the path to the file along with the file itself should be stored. [example: mergeFile.html]
+The output file from this step should be stored with a commit command into the repo, however, it is perfectly valid on its own.
 
 Now it's time to check out the file and have it put back together from the deconstruction in the repository:
 gitlit write <repo location> <output file>
 
 In this case:
 <repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/htmlFileRepo]
-<output file> is where the path to the file along with the file itself should be located. [example: subFolder/htmlFile.html]
-
-
+<output file> is the path to the file along with the file itself should be located. [example: subFolder/htmlFile.html]
