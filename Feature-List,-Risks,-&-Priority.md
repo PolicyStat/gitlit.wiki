@@ -1,5 +1,5 @@
 # Features
-## Initialize/Create a repository with a structured document
+## Initialize/Create a repository with a structured document [Completed]
 ### Description
 Users should be able to create a Git repository with Psychic-Octo-Robot by giving it an HTML document, and telling it to create the repository. 
 
@@ -9,7 +9,7 @@ Users should be able to create a Git repository with Psychic-Octo-Robot by givin
 
 This feature is necessary for any of the other features to work properly, since we need to set up the repo in such a way that all the other operations will be supported.
 
-## Commit a new revision provided a new document
+## Commit a new revision provided a new document [Completed]
 ### Description
 A user should be able to submit a new version of the document (with changes made as they desire) as a commit, and Psychic-Octo-Robot will convert that into the appropriate commit changes in Git.
 ### Risks
@@ -20,7 +20,7 @@ Having this work when branching off a section could be interesting, as it would 
 
 This feature is a linchpin feature, without this, the system doesn't really matter.
 
-## Commit a new revision provided a changed subsection?
+## Commit a new revision provided a changed subsection? [Completed]
 ### Description
 This may be automatically done in the previous feature, more requirements gathering needs to be done before we can state more about this feature.
 ### Risks
@@ -28,7 +28,7 @@ This may be automatically done in the previous feature, more requirements gather
 ### Priority
 
 
-## View differences between revisions of a document
+## View differences between revisions of a document 
 ### Description
 Users should see a well-defined and obvious diff between the old revision and the new revision, ideally rendering the HTML in a manner that lets them see the webpage before and after the change.
 **Risk Level:** Medium
