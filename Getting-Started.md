@@ -24,10 +24,11 @@ gitlit diff <repo location> <output location>
 
 In this case:
 <repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/htmlFileRepo]
-<output location> is the desired path to the diff file. [example: diffFolder/]
+<output location> is the desired path to the diff folder. [example: diffFolder/]
 
-
-
+Now navigate to the diff folder and into the sub-folder for the repository, and open diffDisplay.html
+Use this to visually determine what to keep and what to revert to the previous version.
+When you save the 
 
 
 
