@@ -28,7 +28,7 @@ In this case:
 
 Now navigate to the diff folder and into the sub-folder for the repository, and open diffDisplay.html
 Use this to visually determine what to keep and what to revert to the previous version.
-When you save the 
+When you save the file, place it in a location in an easily by the interface.
 
 
 
