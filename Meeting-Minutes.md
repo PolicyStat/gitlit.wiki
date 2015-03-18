@@ -800,3 +800,18 @@ Discussion:
 * This sprint:
     * diff features -- use different highlighting (green insert, red delete, yellow mod, violet move)
     * start on documentation
+
+# Client Meeting Tuesday, Mar. 18th, 2015, 2:50pm
+### Present: Sydney, Devon, Ian, Kyle, Wes
+
+* Things that got done and didn't get done:
+    * changed POR to gitlit in documentation
+    * merge fixes -- move, edit identification
+        * move logic partially done, other things taking longer than anticipated
+        * git renames -- the same w/ different name or 'move-and-edit', will call it an add and delete instead because file names are always changed
+        * move the discussion of this problem to text-based, to allow time for thought and reflection
+
+* This sprint:
+    * project documentation -- convert README to web page (look that up)
+    * merge edit identification
+    * add test cases for different merge features
