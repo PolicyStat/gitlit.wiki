@@ -19,18 +19,24 @@ In this case:
 <repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/]
 <commit message> is the desired message to go with the commit of the file. [example: 'changed the page header']
 
+Next up is to see the difference between the last commit and the previous one [in this example, the original init and the commit]:
+gitlit diff <repo location> <output location>
+
+In this case:
+<repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/htmlFileRepo]
+<output location> is the desired path to the diff file. [example: diffFolder/]
+
+
+
+
+
+
+
 Now it's time to check out the file and have it put back together from the deconstruction in the repository:
 gitlit write <repo location> <output file>
 
 In this case:
-<repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/]
-<output file> is the path to the file along with the file itself should be located. [example: subFolder/htmlFile.html]
-
-
-
-
-
-
-
+<repo location> is the location where the git repository containing the deconstructed is. [example: subFolder/repos/htmlFileRepo]
+<output file> is where the path to the file along with the file itself should be located. [example: subFolder/htmlFile.html]
 
 
