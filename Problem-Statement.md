@@ -17,7 +17,7 @@ Applications like Google Drive could benefit greatly from having more functional
 
 For the most part, people _could_ just use Git for their documents, even if they aren't code, but for many document types, Git is not suited to managing differences very well, as it just treats all documents as text files (HTML, Microsoft Formats, CSV files, etc.). Additionally, Git is a tool designed by software developers, for software developers, and exists almost purely in a command-line form, or at least, to access most functionality, a command-line must be used. This makes the accessibility of Git to most organizations and people virtually nonexistent, as they would need to learn a tool that has a high burden of knowledge, and get used to using command-line tools, which is foreign to the average user.
 
-# Place your trust in the mighty Psychic-Octo-Robot
+# Place your trust in Gitlit
 Our tool is meant to solve some of the problems that crop up with casual users trying to use Git on non-source-code documents. 
 
 Specifically, our goal is to make an application that will operate on structured documents, such as HTML and XML, offering all of the same operations and functionality that Git offers, but encapsulated in a way that any user familiar with programs as complex as Microsoft Word would be able to understand and use with proficiency.
