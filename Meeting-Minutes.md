@@ -815,3 +815,9 @@ Discussion:
     * project documentation -- convert README to web page (look that up)
     * merge edit identification
     * add test cases for different merge features
+
+# Advisor Meeting Tuesday, Mar. 11th, 2015, 3:19pm
+### Present: Sydney, Devon, Ian, Steve
+
+* Discuss happy charts
+* Work to do on documentation
