@@ -821,3 +821,19 @@ Discussion:
 
 * Discuss happy charts
 * Work to do on documentation
+
+# Client Meeting Tuesday, Mar. 25th, 2015, 2:50pm
+### Present: Sydney, Devon, Kyle, Wes
+
+* What we did last week
+    * some documentation revision
+        * README update
+    * devon very close to merge features
+        * issues with diff libraries
+        * have one file act as interface for BSD license
+        * focus on incremental changes
+
+* What to do this week
+    * testing coverage
+    * finish up merge features
+    * push new version to npm
