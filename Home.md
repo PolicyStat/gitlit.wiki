@@ -8,4 +8,4 @@ Welcome to the psychic-octo-robot wiki!
 
 [Project Timeline](https://github.com/PolicyStat/psychic-octo-robot/wiki/Project-Plan-&-Timeline) 
 
-[Documentation](http://psychic-octo-robot.readthedocs.org/en/latest/)
+[Documentation](http://gitlit.readthedocs.org/en/latest/)
