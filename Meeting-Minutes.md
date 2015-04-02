@@ -837,3 +837,18 @@ Discussion:
     * testing coverage
     * finish up merge features
     * push new version to npm
+
+# Client Meeting Wednesday, Apr. 1st, 2015, 2:50pm
+### Present: Sydney, Devon, Ian, Wes
+
+* What we did last week
+    * move and edits work, colored correctly
+    * radio buttons are ok -- for moves default to 'new' choice, don't let people duplicate their content
+    * add mouseover or inline to show what colors mean
+
+* What to do this week
+    * npm push later tonight
+    * testing coverage for merges and some more diff coverage
+    * continue refactoring
+    * update sphinx
+    * fix up UI
