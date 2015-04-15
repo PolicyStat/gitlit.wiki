@@ -3,7 +3,7 @@ This will be a basic guide on how to get started with Gitlit.
 Begin by installing the package from NPM with:
 npm install -g gitlit
 
-To begin, create an initial repository off of a HTML document with:
+To begin, create an initial repository off of an HTML document with:
 gitlit init <file> <repo location> <repo name>
 
 In this case:
