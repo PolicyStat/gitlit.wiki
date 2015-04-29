@@ -852,3 +852,18 @@ Discussion:
     * continue refactoring
     * update sphinx
     * fix up UI
+
+# Client Meeting Wednesday, Apr. 29th, 2015, 2:50pm
+### Present: Sydney, Devon, Ian, Kyle
+
+* What we did last week
+    * Javascript testing
+    * README edit -- added user profile
+    * git diff bug found
+    * gathered more feedback
+
+* What to do this week
+    * make sure most current version of Git is being used RE: renaming bug
+    * resolved feedback with improvements made 
+    * remove redundant buttons
+    * look into git bug
