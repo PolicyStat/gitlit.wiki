@@ -867,3 +867,17 @@ Discussion:
     * resolved feedback with improvements made 
     * remove redundant buttons
     * look into git bug
+
+# Client Meeting Wednesday, May 6th, 2015, 2:50pm
+### Present: Sydney, Devon, Ian, Kyle, Wes
+
+* What we did last week
+    * Only one column of diff buttons, defaults to keep, button available to revert
+    * Git bug -- educated guess on how to tackle, use later version of Git
+    * Updated docs
+
+* What to do this week
+    * presentation to peers next
+    * next/last meeting on 5/20
+    * use next week to look into bugs
+    * email Wes with timeline for end of year
